@@ -1,7 +1,7 @@
 ## AI · Data · Full-Stack
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/hero?username=akanchha1804&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F194245992%3Fu%3D4b5acbc9a62b7eb45aad681f85fa76a8ed66fce5%26v%3D4" alt="akanchha1804 hero visual" />
+  <img src="assets/hero.svg" alt="Akanchha Singh, building with Python on GitHub" width="100%" />
 </p>
 
 **AKANCHHA SINGH** · AI/ML, Data & Full-Stack Development
