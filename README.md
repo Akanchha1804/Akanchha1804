@@ -1,25 +1,35 @@
+
 ## Delivery pipeline
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/hero?username=akanchha1804&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F194245992%3Fu%3D4b5acbc9a62b7eb45aad681f85fa76a8ed66fce5%26v%3D4" alt="akanchha1804 hero visual" />
+  <img src="https://www.gitskins.com/api/section/hero?username=akanchha1804&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F194245992%3Fv%3D4" alt="akanchha1804 hero visual" />
 </p>
 
-**Akanchha Singh ** · Backend or systems engineer
+**Akanchha Singh** · Backend or systems engineer
 
 ## Operating principles
 
-<pre><code>ROLE        = Frontend or full-stack engineer
-LOCATION    = remote
+<pre><code>ROLE         = Frontend or full-stack engineer
+LOCATION     = remote
 PUBLIC_REPOS = 12
-COMMUNITY   = 0 followers</code></pre>
+COMMUNITY    = 0 followers</code></pre>
 
 Building useful things and learning in public.
 
 ## Infrastructure shipped
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/projects?username=akanchha1804&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F194245992%3Fu%3D4b5acbc9a62b7eb45aad681f85fa76a8ed66fce5%26v%3D4" alt="akanchha1804 projects visual" />
+  <img src="https://www.gitskins.com/api/section/projects?username=akanchha1804&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F194245992%3Fv%3D4" alt="akanchha1804 projects visual" />
 </p>
+
+<p align="center">
+  <a href="https://github.com/akanchha1804?tab=repositories">
+    <img src="https://img.shields.io/badge/View_All_Repositories-161B22?style=for-the-badge&logo=github&logoColor=white" alt="View all repositories" />
+  </a>
+</p>
+
+<!-- PROJECTS:START -->
+<!-- PROJECTS:END -->
 
 ## Uptime in motion
 
@@ -30,21 +40,39 @@ Building useful things and learning in public.
 ## Service signals
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=akanchha1804&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F194245992%3Fu%3D4b5acbc9a62b7eb45aad681f85fa76a8ed66fce5%26v%3D4" alt="akanchha1804 stats visual" />
+  <img src="https://www.gitskins.com/api/section/stats?username=akanchha1804&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F194245992%3Fv%3D4" alt="akanchha1804 stats visual" />
 </p>
 
 <p><code>115 contributions</code> · <code>0 day streak</code></p>
 
 ## Platform toolkit
 
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white) `Jupyter Notebook` ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) `HLSL` `ShaderLab`
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
+`Jupyter Notebook`
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+`HLSL`
+`ShaderLab`
 
 ## Keep it moving
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/social?username=akanchha1804&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F194245992%3Fu%3D4b5acbc9a62b7eb45aad681f85fa76a8ed66fce5%26v%3D4" alt="akanchha1804 social visual" />
+  <img src="https://www.gitskins.com/api/section/social?username=akanchha1804&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F194245992%3Fv%3D4" alt="akanchha1804 social visual" />
 </p>
 
 <a href="https://github.com/akanchha1804">GitHub</a>
 
-<p align="center"><sub>Akanchha Singh  · <a href="https://www.gitskins.com/readme-generator?template=community-devops-remix-7hq3">DevOps Remix</a> template by <a href="https://www.gitskins.com/creators/thisisohan">@thisisohan</a>, a remix of <a href="https://www.gitskins.com/readme-generator?template=devops">DevOps</a> by GitSkins · generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
+<p align="center">
+  <sub>
+    Akanchha Singh ·
+    <a href="https://www.gitskins.com/readme-generator?template=community-devops-remix-7hq3">DevOps Remix</a>
+    template by
+    <a href="https://www.gitskins.com/creators/thisisohan">@thisisohan</a>,
+    a remix of
+    <a href="https://www.gitskins.com/readme-generator?template=devops">DevOps</a>
+    by GitSkins · generated with
+    <a href="https://www.gitskins.com/readme-generator">GitSkins</a>
+  </sub>
+</p>
