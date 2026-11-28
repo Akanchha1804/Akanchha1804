@@ -1,221 +1,50 @@
-<div align="center">
+## Delivery pipeline
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,45:312E81,100:06B6D4&height=220&section=header&text=AKANCHHA%20SINGH&fontSize=46&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=AI%20%2F%20ML%20%20%E2%80%A2%20%20DATA%20ANALYTICS%20%20%E2%80%A2%20%20COMPUTER%20VISION&descAlignY=58&descSize=17&descColor=E5E7EB" width="100%"/>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/hero?username=akanchha1804&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F194245992%3Fu%3D4b5acbc9a62b7eb45aad681f85fa76a8ed66fce5%26v%3D4" alt="akanchha1804 hero visual" />
+</p>
 
-### Building intelligent systems from data.
+**Akanchha Singh ** · Backend or systems engineer
 
-I’m a **Computer Science Engineering student** focused on  
-**Machine Learning, Data Analytics, Computer Vision, and AI-powered applications.**
+## Operating principles
 
-<br>
+<pre><code>ROLE        = Frontend or full-stack engineer
+LOCATION    = remote
+PUBLIC_REPOS = 12
+COMMUNITY   = 0 followers</code></pre>
 
-<a href="https://github.com/Akanchha1804">
-  <img src="https://img.shields.io/badge/GitHub-Akanchha1804-111827?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-<a href="https://www.linkedin.com/in/akanchha-singh/">
-  <img src="https://img.shields.io/badge/LinkedIn-Akanchha%20Singh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="mailto:akanchha1018@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
+Building useful things and learning in public.
 
-</div>
+## Infrastructure shipped
 
----
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/projects?username=akanchha1804&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F194245992%3Fu%3D4b5acbc9a62b7eb45aad681f85fa76a8ed66fce5%26v%3D4" alt="akanchha1804 projects visual" />
+</p>
 
-## About
+## Uptime in motion
 
-I enjoy working on problems where **data, machine learning, and software engineering intersect**.
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=akanchha1804&theme=github-dark" alt="akanchha1804 contribution activity" />
+</p>
 
-My projects span the complete journey from **raw data → model → application → insight**, including model development, feature engineering, APIs, databases, dashboards, and deployment.
+## Service signals
 
-Currently, I’m particularly interested in building **practical AI systems rather than isolated models**.
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=akanchha1804&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F194245992%3Fu%3D4b5acbc9a62b7eb45aad681f85fa76a8ed66fce5%26v%3D4" alt="akanchha1804 stats visual" />
+</p>
 
----
+<p><code>115 contributions</code> · <code>0 day streak</code></p>
 
-## Featured Work
+## Platform toolkit
 
-<table>
-<tr>
-<td width="50%" valign="top">
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white) `Jupyter Notebook` ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) `HLSL` `ShaderLab`
 
-### 🔬 PrognosAI
+## Keep it moving
 
-**AI-driven Predictive Maintenance**
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=akanchha1804&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F194245992%3Fu%3D4b5acbc9a62b7eb45aad681f85fa76a8ed66fce5%26v%3D4" alt="akanchha1804 social visual" />
+</p>
 
-Predicts **Remaining Useful Life (RUL)** from industrial sensor data and provides equipment-health monitoring.
+<a href="https://github.com/akanchha1804">GitHub</a>
 
-**Stack**
-
-`Python` `Scikit-learn` `XGBoost`  
-`FastAPI` `PostgreSQL` `Grafana` `Docker`
-
-**Focus**
-
-Machine Learning · Feature Engineering · APIs · Monitoring
-
-</td>
-
-<td width="50%" valign="top">
-
-### 👁️ Retail Shelf Monitoring
-
-**Computer Vision for Retail Analytics**
-
-YOLOv8-based product detection and shelf monitoring with product counting and restocking intelligence.
-
-**Stack**
-
-`Python` `YOLOv8` `OpenCV` `SKU-110K`
-
-**Focus**
-
-Object Detection · Real-Time Vision · Retail Analytics
-
-<br>
-
-<a href="https://retail-shelf-monitoring.vercel.app">
-  <img src="https://img.shields.io/badge/Live%20Demo-06B6D4?style=for-the-badge&logo=vercel&logoColor=white" />
-</a>
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-### 📊 Customer Intelligence Platform
-
-**Data Analytics & Customer Insights**
-
-An interactive platform for exploring customer behaviour, patterns, and actionable business insights.
-
-**Stack**
-
-`Python` `Pandas` `Streamlit`
-
-**Focus**
-
-Data Analysis · Visualization · Customer Insights
-
-<br>
-
-<a href="https://customer-intelligence-platform-1018.streamlit.app">
-  <img src="https://img.shields.io/badge/Live%20Demo-6D5DFB?style=for-the-badge&logo=streamlit&logoColor=white" />
-</a>
-
-</td>
-
-<td width="50%" valign="top">
-
-### ✈️ AI Trip Planner
-
-**AI-assisted Travel Planning**
-
-A full-stack travel application combining a React frontend, Django backend, and generative AI.
-
-**Stack**
-
-`React` `Django` `OpenAI API` `JavaScript`
-
-**Focus**
-
-Generative AI · APIs · Full-Stack Development
-
-</td>
-</tr>
-</table>
-
-### 🍽️ Epicuria
-
-Restaurant web application with food discovery and preference-based filtering.
-
-`HTML` `CSS` `JavaScript`
-
----
-
-## Technical Focus
-
-<table>
-<tr>
-<td><b>AI / ML</b></td>
-<td>Python · Scikit-learn · XGBoost · OpenCV · YOLO</td>
-</tr>
-<tr>
-<td><b>Data</b></td>
-<td>Pandas · NumPy · PostgreSQL · Power BI · Grafana</td>
-</tr>
-<tr>
-<td><b>Development</b></td>
-<td>FastAPI · Django · React · JavaScript · HTML · CSS</td>
-</tr>
-<tr>
-<td><b>Tools</b></td>
-<td>Docker · Git · GitHub · Jupyter · VS Code</td>
-</tr>
-</table>
-
----
-
-## Experience
-
-**Infosys Springboard — Virtual Internship 6.0**  
-*Development of AI-Driven Predictive Maintenance System using Time-Series Sensor Data*
-
-Worked on an end-to-end predictive maintenance solution involving machine learning, data processing, backend APIs, databases, and visualization.
-
-**Decode Labs — AI / Data Internship**
-
-Hands-on experience with practical AI and data-oriented development using Python, machine learning, and data analysis.
-
-**DRDO — Training in Computer Vision & AI**  
-*July 2026*
-
-**IBM / Coursera — Python for Data Science, AI & Development**
-
----
-
-## What I'm Exploring
-
-<div align="center">
-
-**Machine Learning** &nbsp; → &nbsp;
-**Computer Vision** &nbsp; → &nbsp;
-**Data Intelligence** &nbsp; → &nbsp;
-**AI Applications** &nbsp; → &nbsp;
-**Production Systems**
-
-</div>
-
-I’m interested in systems where **models don't just predict — they become part of something useful.**
-
----
-
-## GitHub Activity
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=Akanchha1804&theme=github-dark-blue&hide_border=true" width="430" />
-
-<br><br>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Akanchha1804&bg_color=0D1117&color=58A6FF&line=6E40C9&point=58A6FF&area=true&hide_border=true&custom_title=Akanchha%20Singh%20%E2%80%94%20Contribution%20Activity" width="95%" />
-
-</div>
----
-
-<div align="center">
-
-### Let's build something intelligent.
-
-<a href="https://www.linkedin.com/in/akanchha-singh/">LinkedIn</a>
-&nbsp; · &nbsp;
-<a href="https://github.com/Akanchha1804">GitHub</a>
-&nbsp; · &nbsp;
-<a href="mailto:akanchha1018@gmail.com">Email</a>
-
-<br><br>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,55:312E81,100:111827&height=110&section=footer" width="100%"/>
-
-</div>
+<p align="center"><sub>Akanchha Singh  · <a href="https://www.gitskins.com/readme-generator?template=community-devops-remix-7hq3">DevOps Remix</a> template by <a href="https://www.gitskins.com/creators/thisisohan">@thisisohan</a>, a remix of <a href="https://www.gitskins.com/readme-generator?template=devops">DevOps</a> by GitSkins · generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
