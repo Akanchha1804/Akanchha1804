@@ -1,10 +1,9 @@
-## AI · Data · Full-Stack
-
+## **AKANCHHA SINGH** - AI/ML · Data · Full-Stack 
 <p align="center">
   <img src="assets/hero.svg" alt="Akanchha Singh, building with Python on GitHub" width="100%" />
 </p>
 
-**AKANCHHA SINGH** · AI/ML, Data & Full-Stack Development
+
 
 <p align="center">
   <a href="https://github.com/akanchha1804"><img src="https://img.shields.io/badge/GitHub-Akanchha1804-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
