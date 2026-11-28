@@ -50,21 +50,41 @@ Final-year B.Tech CSE student with hands-on experience across AI/ML, computer vi
 </p>
 
 <!-- PROJECTS:START -->
-<p align="center"><img src="assets/projects-header.svg" alt="Projects list: 6 projects" width="100%" /></p>
-<table align="center" width="100%">
-  <tr>
-    <td width="50%"><a href="https://github.com/Akanchha1804/RAG-ISL-Avatar"><img src="assets/card-rag-isl-avatar.svg" alt="RAG-ISL-Avatar" width="100%" /></a></td>
-    <td width="50%"><a href="https://github.com/Akanchha1804/Customer-Intelligence-Platform"><img src="assets/card-customer-intelligence-platform.svg" alt="Customer-Intelligence-Platform" width="100%" /></a></td>
-  </tr>
-  <tr>
-    <td width="50%"><a href="https://github.com/Akanchha1804/Retail-Shelf-Monitoring"><img src="assets/card-retail-shelf-monitoring.svg" alt="Retail-Shelf-Monitoring" width="100%" /></a></td>
-    <td width="50%"><a href="https://github.com/Akanchha1804/PrognosAI"><img src="assets/card-prognosai.svg" alt="PrognosAI" width="100%" /></a></td>
-  </tr>
-  <tr>
-    <td width="50%"><a href="https://github.com/Akanchha1804/AI-Trip-Planner"><img src="assets/card-ai-trip-planner.svg" alt="AI-Trip-Planner" width="100%" /></a></td>
-    <td width="50%"><a href="https://github.com/Akanchha1804/Epicuria"><img src="assets/card-epicuria.svg" alt="Epicuria" width="100%" /></a></td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/Akanchha1804/NL-App-Compiler">
+    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=akanchha1804&repo=NL-App-Compiler&theme=github_dark&bg_color=0D1117&border_color=30363D&title_color=58A6FF&text_color=C9D1D9" alt="NL-App-Compiler" />
+  </a>
+  <a href="https://github.com/Akanchha1804/AI-Trip-Planner">
+    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=akanchha1804&repo=AI-Trip-Planner&theme=github_dark&bg_color=0D1117&border_color=30363D&title_color=58A6FF&text_color=C9D1D9" alt="AI-Trip-Planner" />
+  </a>
+  <a href="https://github.com/Akanchha1804/Project-1">
+    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=akanchha1804&repo=Project-1&theme=github_dark&bg_color=0D1117&border_color=30363D&title_color=58A6FF&text_color=C9D1D9" alt="Project-1" />
+  </a>
+  <a href="https://github.com/Akanchha1804/Project-2">
+    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=akanchha1804&repo=Project-2&theme=github_dark&bg_color=0D1117&border_color=30363D&title_color=58A6FF&text_color=C9D1D9" alt="Project-2" />
+  </a>
+  <a href="https://github.com/Akanchha1804/Retail-Shelf-Monitoring">
+    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=akanchha1804&repo=Retail-Shelf-Monitoring&theme=github_dark&bg_color=0D1117&border_color=30363D&title_color=58A6FF&text_color=C9D1D9" alt="Retail-Shelf-Monitoring" />
+  </a>
+  <a href="https://github.com/Akanchha1804/Neural-Nexus">
+    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=akanchha1804&repo=Neural-Nexus&theme=github_dark&bg_color=0D1117&border_color=30363D&title_color=58A6FF&text_color=C9D1D9" alt="Neural-Nexus" />
+  </a>
+  <a href="https://github.com/Akanchha1804/Customer-Intelligence-Platform">
+    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=akanchha1804&repo=Customer-Intelligence-Platform&theme=github_dark&bg_color=0D1117&border_color=30363D&title_color=58A6FF&text_color=C9D1D9" alt="Customer-Intelligence-Platform" />
+  </a>
+  <a href="https://github.com/Akanchha1804/Retail.BI">
+    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=akanchha1804&repo=Retail.BI&theme=github_dark&bg_color=0D1117&border_color=30363D&title_color=58A6FF&text_color=C9D1D9" alt="Retail.BI" />
+  </a>
+  <a href="https://github.com/Akanchha1804/Epicuria">
+    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=akanchha1804&repo=Epicuria&theme=github_dark&bg_color=0D1117&border_color=30363D&title_color=58A6FF&text_color=C9D1D9" alt="Epicuria" />
+  </a>
+  <a href="https://github.com/Akanchha1804/RAG-ISL-Avatar">
+    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=akanchha1804&repo=RAG-ISL-Avatar&theme=github_dark&bg_color=0D1117&border_color=30363D&title_color=58A6FF&text_color=C9D1D9" alt="RAG-ISL-Avatar" />
+  </a>
+  <a href="https://github.com/Akanchha1804/LuxeTravel">
+    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=akanchha1804&repo=LuxeTravel&theme=github_dark&bg_color=0D1117&border_color=30363D&title_color=58A6FF&text_color=C9D1D9" alt="LuxeTravel" />
+  </a>
+</p>
 <!-- PROJECTS:END -->
 
 ## Activity
