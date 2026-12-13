@@ -25,6 +25,9 @@ Final-year B.Tech CSE student with hands-on experience across AI/ML, computer vi
 
 <!-- PROJECTS:START -->
 <p align="center">
+  <a href="https://github.com/Akanchha1804/ChargeMitra">
+    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=akanchha1804&repo=ChargeMitra&theme=github_dark&bg_color=0D1117&border_color=30363D&title_color=58A6FF&text_color=C9D1D9" alt="ChargeMitra" />
+  </a>
   <a href="https://github.com/Akanchha1804/SecondServe">
     <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=akanchha1804&repo=SecondServe&theme=github_dark&bg_color=0D1117&border_color=30363D&title_color=58A6FF&text_color=C9D1D9" alt="SecondServe" />
   </a>
