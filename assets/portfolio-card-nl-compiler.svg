@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="710" height="280" viewBox="0 0 710 280" role="img" aria-labelledby="title description">
+<title id="title">NL → App Compiler</title><desc id="description">Natural-language requirements into structured, validated app schemas. REACT  ·  JAVASCRIPT  ·  LLM WORKFLOWS</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101C30"/><stop offset="1" stop-color="#101F2D"/></linearGradient><radialGradient id="halo"><stop stop-color="#B9ABFF" stop-opacity=".12"/><stop offset="1" stop-color="#B9ABFF" stop-opacity="0"/></radialGradient><pattern id="dots" width="15" height="15" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#9FB3C8" opacity=".1"/></pattern></defs>
+<rect x="1" y="1" width="708" height="278" rx="18" fill="url(#bg)" stroke="#32475D" stroke-width="2"/>
+<rect x="478" y="15" width="215" height="209" rx="14" fill="url(#dots)"/><ellipse cx="590" cy="113" rx="118" ry="108" fill="url(#halo)"/>
+<rect x="30" y="23" width="30" height="3" rx="1.5" fill="#B9ABFF"/>
+<g font-family="Inter, Segoe UI, Arial, sans-serif">
+<text x="30" y="48" font-size="14" font-weight="700" letter-spacing="1.3" fill="#B9ABFF">03 / GENERATIVE AI · PROTOTYPE</text>
+<text x="30" y="87" font-size="33" font-weight="700" fill="#F4F8FD">NL → App</text><text x="30" y="125" font-size="33" font-weight="700" fill="#F4F8FD">Compiler</text><text x="31" y="172" font-size="20" fill="#BDCCD9">Natural-language requirements into</text><text x="31" y="197" font-size="20" fill="#BDCCD9">structured, validated app schemas.</text>
+<path d="M30 222H680" stroke="#334B60" stroke-width="1"/>
+<text x="30" y="252" font-size="14.2" font-weight="600" letter-spacing=".3" fill="#B7C8D6">REACT  ·  JAVASCRIPT  ·  LLM WORKFLOWS</text>
+<text x="628" y="252" font-size="15" font-weight="700" fill="#B9ABFF">CODE</text><path d="M677 246h12m-5-5 5 5-5 5" stroke="#B9ABFF" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g><g transform="translate(500 22)" color="#B9ABFF" fill="none" stroke="#B9ABFF" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="12" width="159" height="48" rx="10"/><path d="M21 28h63m-63 13h97"/><path d="M86 62v23m-59 0h117m-58 0v17m-59-17v17m117-17v17"/><rect x="5" y="103" width="45" height="68" rx="8"/><rect x="64" y="103" width="45" height="68" rx="8"/><rect x="123" y="103" width="45" height="68" rx="8"/><path d="m18 123-7 9 7 9m19-18 7 9-7 9m40-19h19m-19 11h19m-19 11h19"/><ellipse cx="145" cy="125" rx="13" ry="5"/><path d="M132 125v21c0 8 26 8 26 0v-21m-26 10c0 8 26 8 26 0"/></g></svg>

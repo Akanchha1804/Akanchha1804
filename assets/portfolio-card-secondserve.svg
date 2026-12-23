@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="710" height="280" viewBox="0 0 710 280" role="img" aria-labelledby="title description">
+<title id="title">SecondServe Food Rescue</title><desc id="description">Food rescue dispatch with matching, role-based workflows and impact metrics. REACT  ·  FASTAPI  ·  POSTGRESQL</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101C30"/><stop offset="1" stop-color="#101F2D"/></linearGradient><radialGradient id="halo"><stop stop-color="#F3C58A" stop-opacity=".12"/><stop offset="1" stop-color="#F3C58A" stop-opacity="0"/></radialGradient><pattern id="dots" width="15" height="15" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#9FB3C8" opacity=".1"/></pattern></defs>
+<rect x="1" y="1" width="708" height="278" rx="18" fill="url(#bg)" stroke="#32475D" stroke-width="2"/>
+<rect x="478" y="15" width="215" height="209" rx="14" fill="url(#dots)"/><ellipse cx="590" cy="113" rx="118" ry="108" fill="url(#halo)"/>
+<rect x="30" y="23" width="30" height="3" rx="1.5" fill="#F3C58A"/>
+<g font-family="Inter, Segoe UI, Arial, sans-serif">
+<text x="30" y="48" font-size="14" font-weight="700" letter-spacing="1.3" fill="#F3C58A">05 / FULL-STACK · PROTOTYPE</text>
+<text x="30" y="87" font-size="33" font-weight="700" fill="#F4F8FD">SecondServe</text><text x="30" y="125" font-size="33" font-weight="700" fill="#F4F8FD">Food Rescue</text><text x="31" y="172" font-size="20" fill="#BDCCD9">Food rescue dispatch with matching,</text><text x="31" y="197" font-size="20" fill="#BDCCD9">role-based workflows and impact metrics.</text>
+<path d="M30 222H680" stroke="#334B60" stroke-width="1"/>
+<text x="30" y="252" font-size="14.2" font-weight="600" letter-spacing=".3" fill="#B7C8D6">REACT  ·  FASTAPI  ·  POSTGRESQL</text>
+<text x="628" y="252" font-size="15" font-weight="700" fill="#F3C58A">CODE</text><path d="M677 246h12m-5-5 5 5-5 5" stroke="#F3C58A" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g><g transform="translate(500 22)" color="#F3C58A" fill="none" stroke="#F3C58A" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M82 29v19m-51 30L65 58m37 0 35 20m-106 0v61m106-61v61m-106 0 51 29 55-29" stroke-dasharray="5 7"/><rect x="61" y="8" width="44" height="40" rx="10"/><path d="M71 20h24v16H71zM76 20v-5h14v5"/><rect x="10" y="67" width="44" height="44" rx="10"/><path d="M21 91v-14h23v14m-24 0h25l-4 9H24z"/><rect x="116" y="67" width="44" height="44" rx="10"/><path d="M129 81c5-8 11-3 15 1 4-4 10-9 15-1-3 7-9 12-15 18-6-6-12-11-15-18z" transform="translate(-5 0) scale(.98)"/><circle cx="83" cy="151" r="23"/><path d="m73 152 8 8 14-17" stroke-width="4"/></g></svg>

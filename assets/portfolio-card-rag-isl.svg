@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="710" height="280" viewBox="0 0 710 280" role="img" aria-labelledby="title description">
+<title id="title">RAG Speech-to-ISL Avatar</title><desc id="description">Retrieval-augmented speech and text to Indian Sign Language avatar playback. PYTHON  ·  FAISS  ·  WHISPER  ·  FASTAPI</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101C30"/><stop offset="1" stop-color="#101F2D"/></linearGradient><radialGradient id="halo"><stop stop-color="#66E0D0" stop-opacity=".12"/><stop offset="1" stop-color="#66E0D0" stop-opacity="0"/></radialGradient><pattern id="dots" width="15" height="15" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#9FB3C8" opacity=".1"/></pattern></defs>
+<rect x="1" y="1" width="708" height="278" rx="18" fill="url(#bg)" stroke="#32475D" stroke-width="2"/>
+<rect x="478" y="15" width="215" height="209" rx="14" fill="url(#dots)"/><ellipse cx="590" cy="113" rx="118" ry="108" fill="url(#halo)"/>
+<rect x="30" y="23" width="30" height="3" rx="1.5" fill="#66E0D0"/>
+<g font-family="Inter, Segoe UI, Arial, sans-serif">
+<text x="30" y="48" font-size="14" font-weight="700" letter-spacing="1.3" fill="#66E0D0">01 / APPLIED AI · TEAM CAPSTONE</text>
+<text x="30" y="87" font-size="33" font-weight="700" fill="#F4F8FD">RAG Speech-to-ISL</text><text x="30" y="125" font-size="33" font-weight="700" fill="#F4F8FD">Avatar</text><text x="31" y="172" font-size="20" fill="#BDCCD9">Retrieval-augmented speech and text</text><text x="31" y="197" font-size="20" fill="#BDCCD9">to Indian Sign Language avatar playback.</text>
+<path d="M30 222H680" stroke="#334B60" stroke-width="1"/>
+<text x="30" y="252" font-size="14.2" font-weight="600" letter-spacing=".3" fill="#B7C8D6">PYTHON  ·  FAISS  ·  WHISPER  ·  FASTAPI</text>
+<text x="628" y="252" font-size="15" font-weight="700" fill="#66E0D0">CODE</text><path d="M677 246h12m-5-5 5 5-5 5" stroke="#66E0D0" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g><g transform="translate(500 22)" color="#66E0D0" fill="none" stroke="#66E0D0" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="9" width="54" height="43" rx="11"/><path d="M18 30h5l5-11 7 26 7-23 5 8h7"/><path d="M65 30h20v45h19"/><rect x="105" y="52" width="50" height="45" rx="10"/><path d="M115 62h30m-30 9h20m-20 9h26"/><path d="M131 99v17"/><circle cx="131" cy="130" r="11"/><path d="M131 141v29m-21 20 21-20 21 20m-21-43-24 16m24-16 24-16"/><circle cx="108" cy="162" r="4" fill="currentColor"/><circle cx="155" cy="131" r="4" fill="currentColor"/></g></svg>
