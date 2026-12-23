@@ -1,27 +1,67 @@
-## **AKANCHHA SINGH** - AI/ML · Data · Full-Stack 
 <p align="center">
-  <img src="assets/hero.svg" alt="Akanchha Singh, building with Python on GitHub" width="100%" />
+  <img src="assets/portfolio-banner.svg" alt="Akanchha Singh · Applied AI and software engineering · B.Tech CSE, Class of 2027" width="100%" />
 </p>
 
-
-
 <p align="center">
-  <a href="https://github.com/akanchha1804"><img src="https://img.shields.io/badge/GitHub-Akanchha1804-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://linkedin.com/in/akanchha-singh"><img src="https://img.shields.io/badge/LinkedIn-Akanchha_Singh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:akanchha1018@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/akanchha-singh/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:akanchha1018@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-0F766E?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://github.com/Akanchha1804?tab=repositories"><img src="https://img.shields.io/badge/Projects-Explore-334155?style=flat-square&logo=github&logoColor=white" alt="Explore repositories" /></a>
 </p>
 
-## About
+**I build at the intersection of AI, data and software.** I'm a final-year Computer Science and Engineering student in Agra, India, interested in applied machine learning, accessible technology, and building useful products around data and APIs.
 
-<pre><code>ROLE     = AI/ML, Data & Full-Stack Development
-LOCATION = Agra, Uttar Pradesh
-STATUS   = Open to internships & entry-level roles</code></pre>
+**Open to paid internships and 2027 graduate opportunities** in AI/ML, software engineering, backend and data.
 
-Final-year B.Tech CSE student with hands-on experience across AI/ML, computer vision, data analytics, and full-stack development through internships and end-to-end projects. Skilled at turning data into working systems and clear dashboards. Seeking an internship or entry-level role in AI/ML, data, or software development.
+## Featured projects
 
+| Project | What it demonstrates |
+| --- | --- |
+| **[RAG-Augmented Speech-to-ISL Avatar](https://github.com/Akanchha1804/RAG-ISL-Avatar)** · Team capstone | A research prototype for Hindi/English speech and text to Indian Sign Language avatar playback. My contributions include MediaPipe landmark tracking, FastAPI–Unity integration and technical documentation. **Python · FAISS · Whisper · FastAPI · React/3D** |
+| **[Retail Shelf Monitoring](https://github.com/Akanchha1804/Retail-Shelf-Monitoring)** · Computer vision | Shelf-product detection and counting with YOLOv8 and OpenCV, with a dashboard for stock visibility. **Python · YOLOv8 · OpenCV** |
+| **[NL → App Compiler](https://github.com/Akanchha1804/NL-App-Compiler)** · Applied generative AI | Prototype pipeline turning natural-language requirements into structured UI, API, database and auth schemas, with validation and a mock-mode demo. **React · JavaScript · LLM workflows** |
+| **[Customer Intelligence Platform](https://github.com/Akanchha1804/Customer-Intelligence-Platform)** · Data science | Interactive customer analytics and feature engineering with machine learning and visualizations. **Python · Pandas · scikit-learn · Streamlit** |
+| **[SecondServe](https://github.com/Akanchha1804/SecondServe)** · Full-stack prototype | Food rescue dispatch with constraint-aware matching, role-based workflows and an impact dashboard. **React · TypeScript · FastAPI · PostgreSQL** |
+| **[AI Trip Planner](https://github.com/Akanchha1804/AI-Trip-Planner)** · Full-stack | Travel planning interface for personalized itineraries, packing lists and collaborative planning, with REST API and database components. **React · Django · PostgreSQL** |
 
+> The ISL capstone is a prototype for retrieval and playback, not a validated fluent-language interpreter. See the repository for scope and current limitations.
 
-## Infrastructure shipped
+## Technical toolkit
+
+<p>
+  <img src="https://img.shields.io/badge/Python-345994?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/PyTorch-B44632?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/scikit--learn-CE742A?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
+  <img src="https://img.shields.io/badge/OpenCV-6150B6?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV" />
+  <img src="https://img.shields.io/badge/FastAPI-087F76?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Django-195448?style=flat-square&logo=django&logoColor=white" alt="Django" />
+  <img src="https://img.shields.io/badge/React-24546B?style=flat-square&logo=react&logoColor=white" alt="React" />
+  <img src="https://img.shields.io/badge/JavaScript-805F14?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/PostgreSQL-375E86?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Docker-246A99?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Git-A54631?style=flat-square&logo=git&logoColor=white" alt="Git" />
+</p>
+
+| Focus | Tools and concepts |
+| --- | --- |
+| AI & ML | RAG, retrieval, predictive modeling, computer vision, Pandas, PyTorch, scikit-learn, YOLOv8, MediaPipe |
+| Backend & frontend | Python, FastAPI, Django, REST APIs, React, JavaScript, HTML/CSS |
+| Data & visualization | PostgreSQL, Power Query, DAX, Power BI, Grafana, Streamlit, Matplotlib |
+
+## Experience
+
+**Infosys Springboard — Virtual AI Internship** · Feb–Apr 2026  
+Backend, database and dashboard lead for the team project **PrognosAI**, integrating predictive-maintenance outputs into PostgreSQL and equipment-health dashboards in Grafana.
+
+**YuvaIntern — Virtual Retail BI Internship** · May–Jun 2026  
+Built Power BI and DAX reports using Power Query and star-schema data models.
+
+**SmartInternz — Google Cloud Generative AI Virtual Internship** · Jun–Aug 2025  
+Explored LLMs, prompt engineering and cloud AI services.
+
+## More projects
+
+<details>
+<summary>Explore all repositories (auto-updated)</summary>
 
 <!-- PROJECTS:START -->
 <p align="center">
@@ -67,61 +107,6 @@ Final-year B.Tech CSE student with hands-on experience across AI/ML, computer vi
 </p>
 <!-- PROJECTS:END -->
 
-<p align="center">
-  <a href="https://github.com/akanchha1804?tab=repositories">
-    <img src="https://img.shields.io/badge/View_All_Repositories-161B22?style=for-the-badge&logo=github&logoColor=white" alt="View all repositories" />
-  </a>
-</p>
+</details>
 
-## Tech stack
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
-  <img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white" alt="Grafana" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-</p>
-
-## Activity
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=akanchha1804&theme=github-dark" alt="akanchha1804 contribution activity" />
-</p>
-
-## Experience
-
-**YuvaIntern — Virtual Retail Business Intelligence Intern – Power BI Insights** · May 2026 – Jun 2026
-- Delivered weekly retail BI assignments in Power BI and DAX, including star-schema data modeling and Power Query ETL
-- Designed dashboard blueprints and built advanced DAX reports covering YoY analysis, RFM segmentation, and rolling forecasts
-
-**Infosys Springboard Virtual Internship — AI Backend & Database Lead, Dashboard Lead** · Feb 2026 – Apr 2026
-- Led backend and database architecture in a cross-functional team building PrognosAI (see Projects)
-
-**SmartInternz — Google Cloud Generative AI Virtual Internship** · Jun 2025 – Aug 2025
-- Explored prompt engineering, LLMs, and cloud-based AI services on Google Cloud
-
-
-## Stats
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=akanchha1804&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F194245992%3Fu%3D4b5acbc9a62b7eb45aad681f85fa76a8ed66fce5%26v%3D4" alt="akanchha1804 stats visual" />
-</p>
-
-
-
-## Let's connect
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/social?username=akanchha1804&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F194245992%3Fu%3D4b5acbc9a62b7eb45aad681f85fa76a8ed66fce5%26v%3D4&linkedin=https%3A%2F%2Flinkedin.com%2Fin%2Fakanchha-singh&email=akanchha1018%40gmail.com" alt="akanchha1804 social visual" />
-</p>
-
+<p align="center"><a href="https://github.com/Akanchha1804?tab=repositories">View all repositories →</a> · <a href="https://www.linkedin.com/in/akanchha-singh/">Let's connect on LinkedIn →</a></p>
