@@ -14,14 +14,20 @@
 
 ## Featured projects
 
-| Project | What it demonstrates |
-| --- | --- |
-| **[RAG-Augmented Speech-to-ISL Avatar](https://github.com/Akanchha1804/RAG-ISL-Avatar)** · Team capstone | A research prototype for Hindi/English speech and text to Indian Sign Language avatar playback. My contributions include MediaPipe landmark tracking, FastAPI–Unity integration and technical documentation. **Python · FAISS · Whisper · FastAPI · React/3D** |
-| **[Retail Shelf Monitoring](https://github.com/Akanchha1804/Retail-Shelf-Monitoring)** · Computer vision | Shelf-product detection and counting with YOLOv8 and OpenCV, with a dashboard for stock visibility. **Python · YOLOv8 · OpenCV** |
-| **[NL → App Compiler](https://github.com/Akanchha1804/NL-App-Compiler)** · Applied generative AI | Prototype pipeline turning natural-language requirements into structured UI, API, database and auth schemas, with validation and a mock-mode demo. **React · JavaScript · LLM workflows** |
-| **[Customer Intelligence Platform](https://github.com/Akanchha1804/Customer-Intelligence-Platform)** · Data science | Interactive customer analytics and feature engineering with machine learning and visualizations. **Python · Pandas · scikit-learn · Streamlit** |
-| **[SecondServe](https://github.com/Akanchha1804/SecondServe)** · Full-stack prototype | Food rescue dispatch with constraint-aware matching, role-based workflows and an impact dashboard. **React · TypeScript · FastAPI · PostgreSQL** |
-| **[AI Trip Planner](https://github.com/Akanchha1804/AI-Trip-Planner)** · Full-stack | Travel planning interface for personalized itineraries, packing lists and collaborative planning, with REST API and database components. **React · Django · PostgreSQL** |
+<p align="center">
+  <a href="https://github.com/Akanchha1804/RAG-ISL-Avatar"><img src="assets/portfolio-card-rag-isl.svg" width="48%" alt="RAG Speech-to-ISL Avatar — Retrieval-augmented speech and text to Indian Sign Language avatar playback. PYTHON  ·  FAISS  ·  WHISPER  ·  FASTAPI" /></a>
+  <a href="https://github.com/Akanchha1804/Retail-Shelf-Monitoring"><img src="assets/portfolio-card-retail-vision.svg" width="48%" alt="Retail Shelf Monitoring — Detect and count shelf products with an inventory visibility dashboard. YOLOv8  ·  OPENCV  ·  PYTHON" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/Akanchha1804/NL-App-Compiler"><img src="assets/portfolio-card-nl-compiler.svg" width="48%" alt="NL → App Compiler — Natural-language requirements into structured, validated app schemas. REACT  ·  JAVASCRIPT  ·  LLM WORKFLOWS" /></a>
+  <a href="https://github.com/Akanchha1804/Customer-Intelligence-Platform"><img src="assets/portfolio-card-customer-intelligence.svg" width="48%" alt="Customer Intelligence — Customer analytics, feature engineering and interactive visualizations. PANDAS  ·  SCIKIT-LEARN  ·  STREAMLIT" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/Akanchha1804/SecondServe"><img src="assets/portfolio-card-secondserve.svg" width="48%" alt="SecondServe Food Rescue — Food rescue dispatch with matching, role-based workflows and impact metrics. REACT  ·  FASTAPI  ·  POSTGRESQL" /></a>
+  <a href="https://github.com/Akanchha1804/AI-Trip-Planner"><img src="assets/portfolio-card-trip-planner.svg" width="48%" alt="AI Trip Planner — Personalized itineraries, packing lists and collaborative travel planning. REACT  ·  DJANGO  ·  POSTGRESQL" /></a>
+</p>
+
+**Capstone contribution:** MediaPipe landmark tracking, FastAPI–Unity integration and technical documentation.
 
 > The ISL capstone is a prototype for retrieval and playback, not a validated fluent-language interpreter. See the repository for scope and current limitations.
 
