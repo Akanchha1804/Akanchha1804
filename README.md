@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/portfolio-banner.svg" alt="Akanchha Singh · Applied AI and software engineering · B.Tech CSE, Class of 2027" width="100%" />
+  <img src="assets/creative-banner.svg" alt="Akanchha Singh · Applied AI and software engineering · B.Tech CSE, Class of 2027" width="100%" />
 </p>
 
 <p align="center">
@@ -12,56 +12,49 @@
 
 **Open to paid internships and 2027 graduate opportunities** in AI/ML, software engineering, backend and data.
 
-## Featured projects
+## Selected work
 
 <p align="center">
-  <a href="https://github.com/Akanchha1804/RAG-ISL-Avatar"><img src="assets/portfolio-card-rag-isl.svg" width="48%" alt="RAG Speech-to-ISL Avatar — Retrieval-augmented speech and text to Indian Sign Language avatar playback. PYTHON  ·  FAISS  ·  WHISPER  ·  FASTAPI" /></a>
-  <a href="https://github.com/Akanchha1804/Retail-Shelf-Monitoring"><img src="assets/portfolio-card-retail-vision.svg" width="48%" alt="Retail Shelf Monitoring — Detect and count shelf products with an inventory visibility dashboard. YOLOv8  ·  OPENCV  ·  PYTHON" /></a>
-</p>
-<p align="center">
-  <a href="https://github.com/Akanchha1804/NL-App-Compiler"><img src="assets/portfolio-card-nl-compiler.svg" width="48%" alt="NL → App Compiler — Natural-language requirements into structured, validated app schemas. REACT  ·  JAVASCRIPT  ·  LLM WORKFLOWS" /></a>
-  <a href="https://github.com/Akanchha1804/Customer-Intelligence-Platform"><img src="assets/portfolio-card-customer-intelligence.svg" width="48%" alt="Customer Intelligence — Customer analytics, feature engineering and interactive visualizations. PANDAS  ·  SCIKIT-LEARN  ·  STREAMLIT" /></a>
-</p>
-<p align="center">
-  <a href="https://github.com/Akanchha1804/SecondServe"><img src="assets/portfolio-card-secondserve.svg" width="48%" alt="SecondServe Food Rescue — Food rescue dispatch with matching, role-based workflows and impact metrics. REACT  ·  FASTAPI  ·  POSTGRESQL" /></a>
-  <a href="https://github.com/Akanchha1804/AI-Trip-Planner"><img src="assets/portfolio-card-trip-planner.svg" width="48%" alt="AI Trip Planner — Personalized itineraries, packing lists and collaborative travel planning. REACT  ·  DJANGO  ·  POSTGRESQL" /></a>
+  <a href="https://github.com/Akanchha1804/RAG-ISL-Avatar"><img src="assets/creative-card-rag-isl.svg" width="100%" alt="Flagship team capstone: RAG-powered speech-to-Indian Sign Language avatar. Python, Whisper, FAISS, FastAPI, Unity." /></a>
 </p>
 
-**Capstone contribution:** MediaPipe landmark tracking, FastAPI–Unity integration and technical documentation.
+**My capstone contributions:** MediaPipe landmark tracking, FastAPI–Unity integration and technical documentation. This is a research prototype for retrieval and playback, not a validated fluent-language interpreter.
 
-> The ISL capstone is a prototype for retrieval and playback, not a validated fluent-language interpreter. See the repository for scope and current limitations.
+<p align="center">
+  <a href="https://github.com/Akanchha1804/Retail-Shelf-Monitoring"><img src="assets/creative-card-retail-vision.svg" width="48%" alt="Retail Shelf Monitoring — Detect and count shelf products with an inventory visibility dashboard. YOLOv8  ·  OPENCV  ·  PYTHON" /></a>
+  <a href="https://github.com/Akanchha1804/NL-App-Compiler"><img src="assets/creative-card-nl-compiler.svg" width="48%" alt="NL → App Compiler — Natural-language requirements into structured, validated app schemas. REACT  ·  JAVASCRIPT  ·  LLM WORKFLOWS" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Akanchha1804/Customer-Intelligence-Platform"><img src="assets/creative-card-customer-intelligence.svg" width="48%" alt="Customer Intelligence — Customer analytics, feature engineering and interactive visualizations. PANDAS  ·  SCIKIT-LEARN  ·  STREAMLIT" /></a>
+  <a href="https://github.com/Akanchha1804/SecondServe"><img src="assets/creative-card-secondserve.svg" width="48%" alt="SecondServe Food Rescue — Food rescue dispatch with matching, role-based workflows and impact metrics. REACT  ·  FASTAPI  ·  POSTGRESQL" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Akanchha1804/AI-Trip-Planner"><img src="assets/creative-card-trip-planner.svg" width="48%" alt="AI Trip Planner — Personalized itineraries, packing lists and collaborative travel planning. REACT  ·  DJANGO  ·  POSTGRESQL" /></a>
+  <a href="https://github.com/Akanchha1804/Epicuria"><img src="assets/creative-card-epicuria.svg" width="48%" alt="Epicuria — Food discovery with cuisine, allergy and occasion-based filters. HTML  ·  CSS  ·  JAVASCRIPT" /></a>
+</p>
 
 ## Technical toolkit
 
-<p>
-  <img src="https://img.shields.io/badge/Python-345994?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/PyTorch-B44632?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
-  <img src="https://img.shields.io/badge/scikit--learn-CE742A?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
-  <img src="https://img.shields.io/badge/OpenCV-6150B6?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV" />
-  <img src="https://img.shields.io/badge/FastAPI-087F76?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/Django-195448?style=flat-square&logo=django&logoColor=white" alt="Django" />
-  <img src="https://img.shields.io/badge/React-24546B?style=flat-square&logo=react&logoColor=white" alt="React" />
-  <img src="https://img.shields.io/badge/JavaScript-805F14?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/PostgreSQL-375E86?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Docker-246A99?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Git-A54631?style=flat-square&logo=git&logoColor=white" alt="Git" />
-</p>
+![AI & ML](https://img.shields.io/badge/01-AI_%26_ML-7545B2?style=flat-square) **AI & machine learning**  
+Python · PyTorch · scikit-learn · RAG · FAISS · Whisper · YOLOv8 · OpenCV · MediaPipe
 
-| Focus | Tools and concepts |
-| --- | --- |
-| AI & ML | RAG, retrieval, predictive modeling, computer vision, Pandas, PyTorch, scikit-learn, YOLOv8, MediaPipe |
-| Backend & frontend | Python, FastAPI, Django, REST APIs, React, JavaScript, HTML/CSS |
-| Data & visualization | PostgreSQL, Power Query, DAX, Power BI, Grafana, Streamlit, Matplotlib |
+![Software](https://img.shields.io/badge/02-SOFTWARE-158A7B?style=flat-square) **Software engineering**  
+FastAPI · Django · REST APIs · React · JavaScript · HTML/CSS · PostgreSQL · Git · Docker
+
+![Data](https://img.shields.io/badge/03-DATA-AC613C?style=flat-square) **Data & visualization**  
+Pandas · Streamlit · Power BI · Power Query · DAX · Grafana · Matplotlib
 
 ## Experience
 
-**Infosys Springboard — Virtual AI Internship** · Feb–Apr 2026  
+**![AI](https://img.shields.io/badge/AI-7545B2?style=flat-square) Infosys Springboard | Virtual AI Internship** · Feb–Apr 2026  
 Backend, database and dashboard lead for the team project **PrognosAI**, integrating predictive-maintenance outputs into PostgreSQL and equipment-health dashboards in Grafana.
 
-**YuvaIntern — Virtual Retail BI Internship** · May–Jun 2026  
+**![BI](https://img.shields.io/badge/BI-158A7B?style=flat-square) YuvaIntern | Virtual Retail BI Internship** · May–Jun 2026  
 Built Power BI and DAX reports using Power Query and star-schema data models.
 
-**SmartInternz — Google Cloud Generative AI Virtual Internship** · Jun–Aug 2025  
+**![GenAI](https://img.shields.io/badge/GENAI-AC613C?style=flat-square) SmartInternz | Google Cloud Generative AI Virtual Internship** · Jun–Aug 2025  
 Explored LLMs, prompt engineering and cloud AI services.
 
 ## More projects
